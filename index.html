@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ALAMEDA 04 — Real Estate. Imóveis selecionados e acompanhamento imobiliário personalizado.">
+<title>ALAMEDA 04 — Real Estate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#292821;--muted:#777368;--gold:#a88b53;--gold2:#c5ad7b;--ivory:#f7f5ef;--paper:#fffefa;--line:#e6e1d6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:'DM Sans',sans-serif;font-weight:300}
+a{color:inherit;text-decoration:none}.wrap{max-width:1280px;margin:auto;padding:0 5.2vw}
+header{height:92px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:rgba(247,245,239,.96)}
+.brand{display:flex;align-items:center;gap:14px}.mark{width:29px;height:29px;position:relative}.mark:before,.mark:after{content:"";position:absolute;background:var(--gold);height:2px;width:25px;top:14px;left:1px;transform:rotate(-48deg)}.mark:after{width:17px;left:9px;top:18px;transform:rotate(48deg)}
+.brandname{font-size:19px;letter-spacing:.18em;font-weight:500}.brandname span{color:var(--gold)}.nav{display:flex;gap:34px;font-size:11px;letter-spacing:.15em;text-transform:uppercase}.nav a:hover{color:var(--gold)}
+.hero{min-height:620px;display:grid;grid-template-columns: .88fr 1.12fr;align-items:center;gap:5vw;padding-top:48px;padding-bottom:58px}
+.kicker{font-size:10px;letter-spacing:.28em;color:var(--gold);text-transform:uppercase;margin-bottom:26px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(48px,6.1vw,82px);font-weight:400;line-height:1.04;letter-spacing:-.035em;margin:0 0 25px}
+.lead{max-width:390px;color:var(--muted);font-size:15px;line-height:1.9;margin-bottom:35px}
+.cta{display:inline-block;border:1px solid var(--gold);padding:16px 25px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;transition:.2s}.cta:hover{background:var(--gold);color:white}
+.heroimg{height:510px;position:relative;background:#d9d3c7;overflow:hidden}.heroimg img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.72)}.heroimg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.06),transparent 50%)}
+.section{padding:90px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin-bottom:34px}.section h2,.about h2{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(36px,4vw,54px);margin:8px 0 0}.eyebrow{font-size:10px;letter-spacing:.25em;color:var(--gold);text-transform:uppercase}
+.listing{background:var(--paper);border:1px solid var(--line);display:grid;grid-template-columns:1.1fr .9fr;min-height:350px}.listing-photo{min-height:350px;background:#d8d1c4}.listing-photo img{width:100%;height:100%;object-fit:cover;display:block}.listing-info{padding:42px 44px;display:flex;flex-direction:column;justify-content:center}.tag{font-size:9px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}.listing h3{font-family:'Playfair Display',serif;font-size:32px;font-weight:400;margin:14px 0}.place{color:var(--muted);font-size:13px}.price{font-size:21px;margin:26px 0 18px;color:var(--gold)}.facts{display:flex;gap:22px;color:var(--muted);font-size:11px;letter-spacing:.06em;margin-bottom:27px}
+.about{background:#eeebe3;padding:90px 0}.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:9vw;align-items:center}.about p{font-size:14px;line-height:2;color:var(--muted);max-width:520px}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:45px}.service{border-top:1px solid var(--gold2);padding-top:18px}.service strong{font-family:'Playfair Display',serif;font-weight:400;font-size:23px}.service p{font-size:12px;line-height:1.8;color:var(--muted)}
+.contact{padding:90px 0}.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:8vw}.contact p{color:var(--muted);line-height:1.9;font-size:14px}.contactform{display:grid;gap:14px}.contactform input,.contactform textarea{width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;padding:14px 2px;font:inherit;outline:none}.contactform textarea{min-height:90px;resize:vertical}.contactform button{justify-self:start;background:var(--ink);color:white;border:0;padding:16px 26px;letter-spacing:.16em;text-transform:uppercase;font-size:10px;cursor:pointer}
+footer{background:#292821;color:#eae5da;padding:35px 0;font-size:10px;letter-spacing:.12em}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot small{color:#aaa496;letter-spacing:.04em}
+@media(max-width:800px){header{height:auto;padding:23px 0}.wrap{padding:0 6vw}.nav{gap:14px;font-size:9px}.hero{grid-template-columns:1fr;padding-top:65px}.heroimg{height:360px;grid-row:1}.hero-copy{grid-row:2}.listing{grid-template-columns:1fr}.listing-photo{height:260px;min-height:0}.listing-info{padding:30px}.aboutgrid,.contactgrid{grid-template-columns:1fr}.services{grid-template-columns:1fr;gap:18px}.section{padding:65px 0}.foot{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<header><div class="wrap" style="width:100%;display:flex;align-items:center;justify-content:space-between">
+<a class="brand" href="#"><span class="mark"></span><span class="brandname">ALAMEDA <span>04</span></span></a>
+<nav class="nav"><a href="#imoveis">Imóveis</a><a href="#marca">A marca</a><a href="#contactos">Contactos</a></nav></div></header>
+<main>
+<section class="wrap hero">
+<div class="hero-copy"><div class="kicker">Real estate · Portugal</div><h1>Espaços com<br>identidade.</h1><p class="lead">Uma abordagem cuidada ao imobiliário. Selecionamos propriedades e acompanhamos cada processo com discrição, proximidade e atenção ao detalhe.</p><a class="cta" href="#imoveis">Descobrir imóveis</a></div>
+<div class="heroimg"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85" alt="Interior contemporâneo de uma propriedade"></div>
+</section>
+<section class="section wrap" id="imoveis"><div class="sectionhead"><div><div class="eyebrow">Seleção atual</div><h2>Imóveis em destaque</h2></div><div class="eyebrow">ALAMEDA 04 / 01</div></div><div id="property-list"><p style="color:#777368">A carregar imóveis…</p></div></section>
+<section class="about" id="marca"><div class="wrap"><div class="aboutgrid"><div><div class="eyebrow">A marca</div><h2>O valor está<br>nos detalhes.</h2></div><div><p>A ALAMEDA 04 é a marca imobiliária do Grupo Alameda Sazonal. Trabalhamos a apresentação e comercialização de imóveis próprios, com uma visão orientada para a qualidade, a confiança e a relação de longo prazo.</p><p>Com uma identidade discreta e contemporânea, cada propriedade merece uma comunicação à sua medida.</p></div></div>
+<div class="services"><div class="service"><strong>Imóveis próprios</strong><p>Propriedades selecionadas e apresentadas com rigor.</p></div><div class="service"><strong>Apresentação</strong><p>Comunicação cuidada, fotografia e informação clara sobre cada imóvel.</p></div><div class="service"><strong>Acompanhamento</strong><p>Proximidade e transparência ao longo do processo de aquisição.</p></div></div></div></section>
+<section class="contact wrap" id="contactos"><div class="contactgrid"><div><div class="eyebrow">Contacto</div><h2 style="font-family:'Playfair Display',serif;font-size:48px;font-weight:400;margin:10px 0">Vamos conversar.</h2><p>Para informações sobre os imóveis ou para manifestar interesse, entre em contacto com a nossa equipa.</p><p><strong>ALAMEDA 04 — REAL ESTATE</strong><br>Uma marca do Grupo Alameda Sazonal</p></div><form class="contactform" action="mailto:contacto@alameda04.pt" method="post" enctype="text/plain"><input name="Nome" placeholder="Nome" required><input name="Email" type="email" placeholder="Email" required><input name="Telefone" placeholder="Telefone"><textarea name="Mensagem" placeholder="Como podemos ajudar?"></textarea><button type="submit">Enviar mensagem</button></form></div></section>
+</main>
+<footer><div class="wrap foot"><div>ALAMEDA 04 · REAL ESTATE</div><small>ALAMEDA SAZONAL – IMOBILIÁRIA, LDA. · © 2026</small></div></footer>
+<script>
+fetch('/content/imoveis/apulia-t3.json').then(r=>r.json()).then(p=>{
+ const el=document.getElementById('property-list');
+ if(!p||p.published===false){el.innerHTML='<p>Em breve, novas propriedades.</p>';return;}
+ const img=p.cover||'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85';
+ el.innerHTML=`<article class="listing"><div class="listing-photo"><img src="${img}" alt="${p.title||'Imóvel ALAMEDA 04'}"></div><div class="listing-info"><div class="tag">${p.type||'Imóvel selecionado'}</div><h3>${p.title||''}</h3><div class="place">${p.location||''}</div><div class="price">${p.price||''}</div><div class="facts"><span>${p.bedrooms||''} quartos</span><span>${p.bathrooms||''} casas de banho</span><span>${p.area||''}</span></div><a class="cta" href="${p.url||'#contactos'}" target="_blank" rel="noopener">Ver propriedade</a></div></article>`;
+}).catch(()=>{document.getElementById('property-list').innerHTML='<p>Em breve, novas propriedades.</p>';});
+</script>
+</body></html>

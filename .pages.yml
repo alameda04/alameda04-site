@@ -1,0 +1,41 @@
+media:
+  input: public/uploads
+  output: /uploads
+content:
+  - name: imoveis
+    label: Imóveis
+    type: collection
+    path: content/imoveis
+    filename: "{primary}.json"
+    format: json
+    fields:
+      - name: title
+        label: Título
+        type: string
+      - name: type
+        label: Tipologia
+        type: string
+      - name: location
+        label: Localização
+        type: string
+      - name: price
+        label: Preço
+        type: string
+      - name: bedrooms
+        label: Quartos
+        type: number
+      - name: bathrooms
+        label: Casas de banho
+        type: number
+      - name: area
+        label: Área
+        type: string
+      - name: cover
+        label: Fotografia principal
+        type: image
+      - name: url
+        label: Link do anúncio
+        type: string
+      - name: published
+        label: Publicado
+        type: boolean
